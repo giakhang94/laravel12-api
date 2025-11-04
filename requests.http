@@ -1,0 +1,7 @@
+###  test Post
+POST http://localhost/api/test
+Content-Type: application/json
+
+{
+  "name": "Khang"
+}
